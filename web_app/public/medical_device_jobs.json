@@ -8,7 +8,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-16T13:06:15.102759+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752585+00:00",
     "source": "workday"
   },
   {
@@ -20,7 +20,43 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-16T13:06:15.102775+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752588+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Territory Manager (Philadelphia, PA)",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Pennsylvania-Remote/Territory-Manager--Philadelphia--PA-_JR101826-1",
+    "location": "Pennsylvania Remote",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted Today",
+    "scraped_date": "2026-12-17T07:59:07.752553+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Sr Quality Engineer I (Risk Analysis)",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Sr-Quality-Engineer-I--Risk-Analysis-_JR101821",
+    "location": "California - High Bluff",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted Today",
+    "scraped_date": "2026-12-17T07:59:07.752577+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Sr Quality Engineer I - Manufacturing",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---Barnes/Sr-Quality-Engineer-I---Manufacturing_JR101614-1",
+    "location": "California - Barnes",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted Today",
+    "scraped_date": "2026-12-17T07:59:07.752582+00:00",
     "source": "workday"
   },
   {
@@ -32,7 +68,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 9 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102789+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752609+00:00",
     "source": "workday"
   },
   {
@@ -44,7 +80,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 8 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102787+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752606+00:00",
     "source": "workday"
   },
   {
@@ -56,7 +92,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 7 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102785+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752603+00:00",
     "source": "workday"
   },
   {
@@ -68,7 +104,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 5 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102780+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752593+00:00",
     "source": "workday"
   },
   {
@@ -80,7 +116,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 5 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102781+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752596+00:00",
     "source": "workday"
   },
   {
@@ -92,7 +128,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 5 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102783+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752599+00:00",
     "source": "workday"
   },
   {
@@ -104,7 +140,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102807+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551758+00:00",
     "source": "workday"
   },
   {
@@ -116,7 +152,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102809+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551774+00:00",
     "source": "workday"
   },
   {
@@ -128,7 +164,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102810+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551777+00:00",
     "source": "workday"
   },
   {
@@ -140,19 +176,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952455+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Tandem Diabetes Care",
-    "company_id": "tandemdiabetes",
-    "job_title": "Clinical Diabetes Sales Specialist (West Virginia - Charleston)",
-    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/West-Virginia-Remote/Clinical-Diabetes-Sales-Specialist--West-Virginia---Charleston-_JR101666-1",
-    "location": "West Virginia Remote",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952469+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551779+00:00",
     "source": "workday"
   },
   {
@@ -164,7 +188,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952472+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551781+00:00",
     "source": "workday"
   },
   {
@@ -176,7 +200,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952474+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551782+00:00",
     "source": "workday"
   },
   {
@@ -188,7 +212,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952476+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551784+00:00",
     "source": "workday"
   },
   {
@@ -200,7 +224,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952478+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551786+00:00",
     "source": "workday"
   },
   {
@@ -212,19 +236,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952480+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Tandem Diabetes Care",
-    "company_id": "tandemdiabetes",
-    "job_title": "Sr Quality Engineer I - Manufacturing",
-    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---Barnes/Sr-Quality-Engineer-I---Manufacturing_JR101614-1",
-    "location": "California - Barnes",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952482+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551788+00:00",
     "source": "workday"
   },
   {
@@ -236,7 +248,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952484+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551790+00:00",
     "source": "workday"
   },
   {
@@ -248,7 +260,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952486+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551791+00:00",
     "source": "workday"
   },
   {
@@ -260,7 +272,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952488+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551793+00:00",
     "source": "workday"
   },
   {
@@ -272,7 +284,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952490+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551794+00:00",
     "source": "workday"
   },
   {
@@ -284,7 +296,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952491+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551796+00:00",
     "source": "workday"
   },
   {
@@ -296,7 +308,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952493+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551797+00:00",
     "source": "workday"
   },
   {
@@ -308,7 +320,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.952495+00:00",
+    "scraped_date": "2026-12-17T07:59:08.551799+00:00",
     "source": "workday"
   },
   {
@@ -320,7 +332,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102801+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752629+00:00",
     "source": "workday"
   },
   {
@@ -332,7 +344,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102803+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752631+00:00",
     "source": "workday"
   },
   {
@@ -344,7 +356,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 22 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102799+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752627+00:00",
     "source": "workday"
   },
   {
@@ -356,7 +368,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 21 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102797+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752625+00:00",
     "source": "workday"
   },
   {
@@ -368,7 +380,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 2 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102778+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752591+00:00",
     "source": "workday"
   },
   {
@@ -380,7 +392,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 15 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102796+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752623+00:00",
     "source": "workday"
   },
   {
@@ -392,7 +404,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 13 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102794+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752622+00:00",
     "source": "workday"
   },
   {
@@ -404,7 +416,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 12 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102790+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752612+00:00",
     "source": "workday"
   },
   {
@@ -416,8 +428,32 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 12 Days Ago",
-    "scraped_date": "2026-12-16T13:06:15.102792+00:00",
+    "scraped_date": "2026-12-17T07:59:07.752616+00:00",
     "source": "workday"
+  },
+  {
+    "company_name": "AcuityMD",
+    "company_id": "acuitymd",
+    "job_title": "Office Manager",
+    "job_link": "https://job-boards.greenhouse.io/acuitymd/jobs/6262789004",
+    "location": "Boston",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "2026-12-16",
+    "scraped_date": "2026-12-17T07:59:13.885787+00:00",
+    "source": "greenhouse"
+  },
+  {
+    "company_name": "AcuityMD",
+    "company_id": "acuitymd",
+    "job_title": "Senior Field Marketing Manager (Mktg 325)",
+    "job_link": "https://job-boards.greenhouse.io/acuitymd/jobs/6297192004",
+    "location": "Boston or Remote",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "2026-12-16",
+    "scraped_date": "2026-12-17T07:59:13.885796+00:00",
+    "source": "greenhouse"
   },
   {
     "company_name": "Butterfly Network",
@@ -428,7 +464,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-15",
-    "scraped_date": "2026-12-16T13:06:18.744480+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405838+00:00",
     "source": "greenhouse"
   },
   {
@@ -440,7 +476,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-15",
-    "scraped_date": "2026-12-16T13:06:18.744508+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405865+00:00",
     "source": "greenhouse"
   },
   {
@@ -452,7 +488,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-15",
-    "scraped_date": "2026-12-16T13:06:18.744510+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405867+00:00",
     "source": "greenhouse"
   },
   {
@@ -464,19 +500,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-15",
-    "scraped_date": "2026-12-16T13:06:21.236065+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "AcuityMD",
-    "company_id": "acuitymd",
-    "job_title": "Senior Product Designer",
-    "job_link": "https://job-boards.greenhouse.io/acuitymd/jobs/6284326004",
-    "location": "Boston or Remote",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-15",
-    "scraped_date": "2026-12-16T13:06:21.236070+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885799+00:00",
     "source": "greenhouse"
   },
   {
@@ -488,7 +512,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-14",
-    "scraped_date": "2026-12-16T13:06:22.483705+00:00",
+    "scraped_date": "2026-12-17T07:59:15.115017+00:00",
     "source": "greenhouse"
   },
   {
@@ -500,7 +524,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-14",
-    "scraped_date": "2026-12-16T13:06:18.744463+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405819+00:00",
     "source": "greenhouse"
   },
   {
@@ -512,31 +536,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-14",
-    "scraped_date": "2026-12-16T13:06:18.744478+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "Butterfly Network",
-    "company_id": "butterflynetwork",
-    "job_title": "Senior Manager, Clinical Research",
-    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=7785599003",
-    "location": "Burlington, MA Office; California - Hybrid; New York, NY Office",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-14",
-    "scraped_date": "2026-12-16T13:06:18.744506+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "AcuityMD",
-    "company_id": "acuitymd",
-    "job_title": "Office Manager",
-    "job_link": "https://job-boards.greenhouse.io/acuitymd/jobs/6262789004",
-    "location": "Boston",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-11",
-    "scraped_date": "2026-12-16T13:06:21.236054+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405835+00:00",
     "source": "greenhouse"
   },
   {
@@ -548,7 +548,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-11",
-    "scraped_date": "2026-12-16T13:06:21.236057+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885790+00:00",
     "source": "greenhouse"
   },
   {
@@ -560,7 +560,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-10",
-    "scraped_date": "2026-12-16T13:06:21.236063+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885798+00:00",
     "source": "greenhouse"
   },
   {
@@ -572,7 +572,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-16T13:06:18.744513+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405871+00:00",
     "source": "greenhouse"
   },
   {
@@ -584,7 +584,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-16T13:06:18.744515+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405874+00:00",
     "source": "greenhouse"
   },
   {
@@ -596,7 +596,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-16T13:06:21.236059+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885792+00:00",
     "source": "greenhouse"
   },
   {
@@ -608,7 +608,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-16T13:06:21.236071+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885805+00:00",
     "source": "greenhouse"
   },
   {
@@ -620,7 +620,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-16T13:06:21.236075+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885809+00:00",
     "source": "greenhouse"
   },
   {
@@ -632,7 +632,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-04",
-    "scraped_date": "2026-12-16T13:06:18.744483+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405841+00:00",
     "source": "greenhouse"
   },
   {
@@ -644,7 +644,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-04",
-    "scraped_date": "2026-12-16T13:06:21.236073+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885807+00:00",
     "source": "greenhouse"
   },
   {
@@ -656,7 +656,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-16T13:06:18.744485+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405843+00:00",
     "source": "greenhouse"
   },
   {
@@ -668,7 +668,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-16T13:06:18.744488+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405845+00:00",
     "source": "greenhouse"
   },
   {
@@ -680,7 +680,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-16T13:06:18.744490+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405847+00:00",
     "source": "greenhouse"
   },
   {
@@ -692,7 +692,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-16T13:06:18.744495+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405853+00:00",
     "source": "greenhouse"
   },
   {
@@ -704,7 +704,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-16T13:06:18.744498+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405856+00:00",
     "source": "greenhouse"
   },
   {
@@ -716,7 +716,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-16T13:06:18.744503+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405860+00:00",
     "source": "greenhouse"
   },
   {
@@ -728,7 +728,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-16T13:06:18.744505+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405862+00:00",
     "source": "greenhouse"
   },
   {
@@ -740,7 +740,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-16T13:06:18.744511+00:00",
+    "scraped_date": "2026-12-17T07:59:11.405869+00:00",
     "source": "greenhouse"
   },
   {
@@ -752,7 +752,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-16T13:06:21.236066+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885801+00:00",
     "source": "greenhouse"
   },
   {
@@ -764,7 +764,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-02",
-    "scraped_date": "2026-12-16T13:06:21.236040+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885773+00:00",
     "source": "greenhouse"
   },
   {
@@ -776,7 +776,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-11-23",
-    "scraped_date": "2026-12-16T13:06:21.236068+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885803+00:00",
     "source": "greenhouse"
   },
   {
@@ -788,7 +788,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-11-12",
-    "scraped_date": "2026-12-16T13:06:21.236061+00:00",
+    "scraped_date": "2026-12-17T07:59:13.885794+00:00",
     "source": "greenhouse"
   }
 ]
