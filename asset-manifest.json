@@ -1,11 +1,11 @@
 {
   "files": {
     "main.css": "/MedTechJobs/static/css/main.0762b270.css",
-    "main.js": "/MedTechJobs/static/js/main.46771c2d.js",
+    "main.js": "/MedTechJobs/static/js/main.d98cd682.js",
     "index.html": "/MedTechJobs/index.html"
   },
   "entrypoints": [
     "static/css/main.0762b270.css",
-    "static/js/main.46771c2d.js"
+    "static/js/main.d98cd682.js"
   ]
 }
