@@ -1,38 +1,74 @@
 [
   {
-    "company_name": "Tandem Diabetes Care",
-    "company_id": "tandemdiabetes",
-    "job_title": "Sr Software Quality Assurance Engineer",
-    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Sr-Software-Quality-Assurance-Engineer-I_JR101830-1",
-    "location": "Remote US",
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Filed Logistics Specialist",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Portland/Filed-Logistics-Specialist_R93633",
+    "location": "US - Portland",
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-24T08:11:11.651995+00:00",
+    "scraped_date": "2026-12-25T08:29:04.917531+00:00",
     "source": "workday"
   },
   {
-    "company_name": "Tandem Diabetes Care",
-    "company_id": "tandemdiabetes",
-    "job_title": "Product Marketing Manager, Insulin Pump Systems",
-    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Product-Marketing-Manager---Medical-Device-Technology_JR101842",
-    "location": "Remote US",
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Domestic AWM Returns and Repairs Specialist",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/CR---Alajuela-Coyol/Domestic-AWM-Returns-and-Repairs-Specialist_R93521",
+    "location": "CR - Alajuela, Coyol",
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-24T08:11:11.652013+00:00",
+    "scraped_date": "2026-12-25T08:29:04.917533+00:00",
     "source": "workday"
   },
   {
-    "company_name": "Tandem Diabetes Care",
-    "company_id": "tandemdiabetes",
-    "job_title": "Embedded Software Engineer I",
-    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1",
-    "location": "California - High Bluff",
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Associate, Global Customer Care, Japan",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/JPN---Tokyo-Logistics-Heiwajima/Associate--Global-Customer-Care--Japan_R93468",
+    "location": "JPN - Tokyo Logistics Heiwajima",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 9 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652038+00:00",
+    "posting_date": "Posted Yesterday",
+    "scraped_date": "2026-12-25T08:29:04.917536+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "IT Senior Manager CPQ",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/IND---GBS-Pune-Kharadi/IT-Senior-Manager-CPQ_R93232",
+    "location": "IND - GBS-Pune-Kharadi",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted Yesterday",
+    "scraped_date": "2026-12-25T08:29:04.917539+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/CHN---Shanghai/Account-Manager_R93494",
+    "location": "CHN - Shanghai",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted Today",
+    "scraped_date": "2026-12-25T08:29:04.917512+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/CHN---Field/Account-Manager_R93513",
+    "location": "CHN - Field",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted Today",
+    "scraped_date": "2026-12-25T08:29:04.917527+00:00",
     "source": "workday"
   },
   {
@@ -43,8 +79,8 @@
     "location": "Pennsylvania Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 8 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652031+00:00",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226643+00:00",
     "source": "workday"
   },
   {
@@ -55,8 +91,8 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 8 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652033+00:00",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226645+00:00",
     "source": "workday"
   },
   {
@@ -67,8 +103,128 @@
     "location": "California - Barnes",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 8 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652036+00:00",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226647+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager, AWM (West Region) - Future Opportunities",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---San-Francisco-CA/Account-Manager--AWM--West-Region----Future-Opportunities_R90381",
+    "location": "8 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958167+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager, AWM (Northeast Region) - Future Opportunities",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---New-York-NY/Account-Manager--AWM--Northeast-Region----Future-Opportunities_R90376",
+    "location": "16 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958169+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager, AWM (South/Southeast Region) - Future Opportunities",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Orlando-FL/Account-Manager--AWM--Southeast-Region----Future-Opportunities_R90377",
+    "location": "12 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958171+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Senior Associate OTC",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/CR---Alajuela-Coyol/Credit-and-Collections-Specialist-1_R92371",
+    "location": "CR - Alajuela, Coyol",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958174+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Business Process Expert - MFG (Manufacturing)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Field/Business-Process-Expert---MFG--Manufacturing-_R92993-1",
+    "location": "US - Field",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958177+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Inventory Coordinator",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/MEX---Mexico-City-Warehouse/Inventory-Coordinator_R93243",
+    "location": "MEX - Mexico City Warehouse",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028505+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Full-Line Sales Representative (Myrtle Beach, SC)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Myrtle-Beach-SC/Full-Line-Sales-Representative--Charlotte--NC-_R93715",
+    "location": "US - Myrtle Beach, SC",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028519+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager, Biologics (Wilmington, NC)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Wilmington-NC/Account-Manager--Biologics--Wilmington--NC-_R93714-1",
+    "location": "US - Wilmington, NC",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028523+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Incision Specialist",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/UK---Leeds/Incision-Specialist_R92540-1",
+    "location": "2 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028525+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Hospital Area Manager, Advanced Wound Management - North-East NL",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/NLD---Groningen/Hospital-Area-Manager--Advanced-Wound-Management---North-East-NL_R91722",
+    "location": "NLD - Groningen",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 9 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028527+00:00",
     "source": "workday"
   },
   {
@@ -79,8 +235,128 @@
     "location": "Pennsylvania Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 7 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652029+00:00",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226641+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Pricing Analyst",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/CR---Alajuela-Coyol/Pricing-Analyst_R93600",
+    "location": "CR - Alajuela, Coyol",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958095+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Salesforce Business Analyst",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Brazil---office-positions/Salesforce-Business-Analyst_R91981",
+    "location": "Brazil - office positions",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958097+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Full-Line Associate Sales Representative (Hickory/Lenoir/Boone/Statesville, NC)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Hickory-NC/Full-Line-Associate-Sales-Representative--Hickory-Lenoir-Boone-Statesville--NC-_R93489-1",
+    "location": "US - Hickory, NC",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958099+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Robotics Clinical Specialist (Louisville, KY)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Louisville-KY/Robotics-Clinical-Specialist--Louisville--KY-_R93654",
+    "location": "US - Louisville, KY",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958101+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "IT Audit and Programme Assurance Manager",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/UK---Watford/IT-Audit-and-Programme-Assurance-Manager_R93534",
+    "location": "3 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958103+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Logistics Operations Specialist (f/m/x) Medical Education (part-time)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/AUT---Schwechat/Logistics-Operations-Specialist--f-m-x--Medical-Education-DACH_R92138",
+    "location": "AUT - Schwechat",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958149+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Mitarbeiter (w/m/x) Logistik Medizinprodukte (Teilzeit)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/AUT---Schwechat/Mitarbeiter--w-m-x--Logistik-Medizinprodukte--Teilzeit-_R93138",
+    "location": "AUT - Schwechat",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958156+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Sales Consultant: Reconstruction & Robotics",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/ZAF---Johannesburg/Sales-Consultant--Reconstruction---Robotics_R93518",
+    "location": "ZAF - Johannesburg",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958159+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Warehouse Operator",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/KOR---Seoul/Warehouse-Operator_R93466",
+    "location": "KOR - Seoul",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958162+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "オーソぺディックス事業部_リコン営業職　(東京都）",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/JPN---Tokyo/----_R93014",
+    "location": "JPN - Tokyo",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958165+00:00",
     "source": "workday"
   },
   {
@@ -91,8 +367,8 @@
     "location": "California Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 6 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652020+00:00",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226631+00:00",
     "source": "workday"
   },
   {
@@ -103,8 +379,8 @@
     "location": "South Carolina Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 6 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652022+00:00",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226634+00:00",
     "source": "workday"
   },
   {
@@ -115,8 +391,8 @@
     "location": "Remote US",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 6 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652025+00:00",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226636+00:00",
     "source": "workday"
   },
   {
@@ -127,8 +403,296 @@
     "location": "United Kingdom Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 6 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652027+00:00",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226639+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Recruiter",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/CR---Alajuela-Coyol/Recruiter_R93781",
+    "location": "CR - Alajuela, Coyol",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928225+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Key Accounts Director, Emerging Markets",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/UAE---DUBAI/Key-Accounts-Director--Emerging-Markets_R93168",
+    "location": "UAE - DUBAI",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928226+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Associate Global Marketing Manager - Andover",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Boston-MA/Global-Marketing-Manager---Andover_R90776",
+    "location": "US - Boston, MA",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958070+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Logistics Specialist",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/UK---Godmanchester/Logistics-Specialist_R93187",
+    "location": "UK - Godmanchester",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958085+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Sales Representative (Advanced Wound Management), Lisboa & Southern Portugal",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/PRT---Lisboa/Sales-Representative--AWM-Portfolio-_R92648",
+    "location": "3 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958088+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Sr. Associate, Global Customer Care",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/IND---NonGBS-Pune-Kharadi/Sr-Associate--Global-Customer-Care_R93400",
+    "location": "IND - NonGBS-Pune-Kharadi",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958090+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Field Service Engineer",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/BEL---Field/Field-Service-Engineer_R93670",
+    "location": "BEL - Field",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-25T08:29:06.958092+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Associate Account Manager, Orthopaedics (Ontario)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/CAN---Toronto-Ontario/Associate-Account-Manager--Orthopaedics--Ontario-_R93606",
+    "location": "CAN - Toronto, Ontario",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928189+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Production Supervisor (3rd Shift)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Memphis-TN/Production-Supervisor--3rd-Shift-_R93673",
+    "location": "Memphis, TN",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928192+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Representante de Ventas, Sports Medicine (Ciudad de México)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/MEX---Mexico-City-Office/Representante-de-Ventas--Sports-Medicine--Ciudad-de-Mxico-_R93793",
+    "location": "MEX - Mexico City Office",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928194+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "District Manager, BIOT (Northeast)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---New-York-NY/District-Manager--BIOT--Northeast-_R93683",
+    "location": "5 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928196+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "District Manager, EXT (Philadelphia)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Philadelphia-PA/District-Manager--EXT--Philadelphia-_R93724",
+    "location": "US - Philadelphia, PA",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928199+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager - Reading and Oxford",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/UK---Reading/Account-Manager---Reading-and-Oxford_R93616",
+    "location": "2 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928201+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Assistant Global Marketing Manager",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/UK---Hull-GBU-Office/Assistant-Global-Marketing-Manager_R92340",
+    "location": "3 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928203+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Senior Finance Analyst",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/POL---Wroclaw/Financial-Planning-Analyst-3_R93527",
+    "location": "POL - Wroclaw",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928205+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Team Leader, Global Customer Care",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/ESP---Esplugues-Campus/Team-Leader--Global-Customer-Care--Spain_R93008",
+    "location": "ESP - Esplugues Campus",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928207+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Document Review & Data Entry Administrator (Fixed-term)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/KOR---Seoul/Document-Review---Data-Entry-Administrator_R93218",
+    "location": "KOR - Seoul",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928210+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Surgical Solution Manager",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/UK---Aberdeen/Surgical-Solution-Manager_R93628",
+    "location": "UK - Aberdeen",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928212+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "SAP Cloud Infrastructure Architect",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/POL---Wroclaw/SAP-Cloud-Infrastructure-Architect_R91287",
+    "location": "POL - Wroclaw",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928214+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Occupational Health and Wellbeing Lead",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/UK---Hull-GBU-Office/Occupational-Health-and-Wellbeing-Lead_R91136",
+    "location": "UK - Hull GBU Office",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928216+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Associate Dispute Resolution OTC (English & German speaking)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/POL---Wroclaw/Associate-Dispute-Resolution-OTC--English---German-speaking-_R93203",
+    "location": "POL - Wroclaw",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928218+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Senior Manager, PLM Solution Architecture",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/IND---NonGBS-Pune-Kharadi/Senior-Manager--PLM-Solution-Architecture_R93496",
+    "location": "IND - NonGBS-Pune-Kharadi",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928220+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "IT Service Desk Team Leader",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/IND---NonGBS-Pune-Kharadi/IT-Service-Desk-Team-Leader_R93502",
+    "location": "IND - NonGBS-Pune-Kharadi",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 4 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928222+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Sr. Electrical Test Engineer I",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---Barnes/Sr-Electrical-Test-Engineer-I_JR101742",
+    "location": "California - Barnes",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 30+ Days Ago",
+    "scraped_date": "2026-12-25T08:29:21.019088+00:00",
     "source": "workday"
   },
   {
@@ -140,7 +704,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458819+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019091+00:00",
     "source": "workday"
   },
   {
@@ -152,7 +716,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458821+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019093+00:00",
     "source": "workday"
   },
   {
@@ -164,7 +728,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458823+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019096+00:00",
     "source": "workday"
   },
   {
@@ -176,7 +740,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458826+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019098+00:00",
     "source": "workday"
   },
   {
@@ -188,7 +752,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458834+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019101+00:00",
     "source": "workday"
   },
   {
@@ -200,7 +764,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458836+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019103+00:00",
     "source": "workday"
   },
   {
@@ -212,7 +776,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458838+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019142+00:00",
     "source": "workday"
   },
   {
@@ -224,7 +788,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458840+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019147+00:00",
     "source": "workday"
   },
   {
@@ -236,7 +800,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458842+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019150+00:00",
     "source": "workday"
   },
   {
@@ -248,7 +812,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458844+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019153+00:00",
     "source": "workday"
   },
   {
@@ -260,7 +824,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458845+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019155+00:00",
     "source": "workday"
   },
   {
@@ -272,7 +836,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458847+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019157+00:00",
     "source": "workday"
   },
   {
@@ -284,7 +848,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458849+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019160+00:00",
     "source": "workday"
   },
   {
@@ -296,7 +860,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458851+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019162+00:00",
     "source": "workday"
   },
   {
@@ -308,55 +872,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458853+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Tandem Diabetes Care",
-    "company_id": "tandemdiabetes",
-    "job_title": "Sr. Electrical Test Engineer I",
-    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---Barnes/Sr-Electrical-Test-Engineer-I_JR101742",
-    "location": "California - Barnes",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "Posted 30 Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458817+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Tandem Diabetes Care",
-    "company_id": "tandemdiabetes",
-    "job_title": "Sr. Supervisor, Supply Chain (7:00 AM - 4:00 PM EST)",
-    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Sr-Supervisor--Supply-Chain--7-00-AM---4-00-PM-EST-_JR101633-1",
-    "location": "Remote US",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "Posted 23 Days Ago",
-    "scraped_date": "2026-12-24T08:11:12.458799+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Tandem Diabetes Care",
-    "company_id": "tandemdiabetes",
-    "job_title": "Sr. Product Manager, International",
-    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/International-Sr-Product-Manager_JR101578-1",
-    "location": "Remote US",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "Posted 21 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652054+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Tandem Diabetes Care",
-    "company_id": "tandemdiabetes",
-    "job_title": "Sr Director, Design Quality Engineering",
-    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Sr-Director--Design-Quality-Engineering_JR101759-1",
-    "location": "California - High Bluff",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "Posted 20 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652052+00:00",
+    "scraped_date": "2026-12-25T08:29:21.019164+00:00",
     "source": "workday"
   },
   {
@@ -367,8 +883,8 @@
     "location": "Remote US",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 2 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652016+00:00",
+    "posting_date": "Posted 3 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226626+00:00",
     "source": "workday"
   },
   {
@@ -379,8 +895,260 @@
     "location": "2 Locations",
     "department": "Not specified",
     "jobType": "Not specified",
+    "posting_date": "Posted 3 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226628+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Field Logistics Specialist",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Southbury/Field-Logistics-Specialist_R93661",
+    "location": "US - Southbury",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 3 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917564+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Senior Trade Compliance Manager, North America",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Senior-Trade-Compliance-Manager--North-America_R93791-1",
+    "location": "2 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 3 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917566+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Logistics Specialist 2",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Memphis-Appling-Center/Logistics-Specialist-2_R93287",
+    "location": "US - Memphis Appling Center",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 3 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917568+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Packaging Operator 1 (3rd shift)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Memphis-TN/Packaging-Operator-1--3rd-shift-_R93676",
+    "location": "US - Memphis, TN",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 3 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917570+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Lead Solution Architect - Group Functions",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/IND---NonGBS-Pune-Kharadi/Lead-Solution-Architect---Group-Functions_R93486",
+    "location": "IND - NonGBS-Pune-Kharadi",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 3 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928170+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Territory Manager  (w/m/x) Endoprothetik (Region Kaiserslautern)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/DEU---Rheinland-Pfalz/Territory-Manager---w-m-x--Endoprothetik--Region-Kaiserslautern-_R93615",
+    "location": "DEU - Rheinland-Pfalz",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 3 Days Ago",
+    "scraped_date": "2026-12-25T08:29:05.928186+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Sr. Supervisor, Supply Chain (7:00 AM - 4:00 PM EST)",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Sr-Supervisor--Supply-Chain--7-00-AM---4-00-PM-EST-_JR101633-1",
+    "location": "Remote US",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 24 Days Ago",
+    "scraped_date": "2026-12-25T08:29:21.019072+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Sr. Product Manager, International",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/International-Sr-Product-Manager_JR101578-1",
+    "location": "Remote US",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 22 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226666+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Sr Director, Design Quality Engineering",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Sr-Director--Design-Quality-Engineering_JR101759-1",
+    "location": "California - High Bluff",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 21 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226664+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Sr Software Quality Assurance Engineer",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Sr-Software-Quality-Assurance-Engineer-I_JR101830-1",
+    "location": "Remote US",
+    "department": "Not specified",
+    "jobType": "Not specified",
     "posting_date": "Posted 2 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652018+00:00",
+    "scraped_date": "2026-12-25T08:29:20.226610+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Product Marketing Manager, Insulin Pump Systems",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/Product-Marketing-Manager---Medical-Device-Technology_JR101842",
+    "location": "Remote US",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226623+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Material Planner",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Fort-Worth/Material-Planner_R93235",
+    "location": "Fort Worth",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917541+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Associate Medical Education Manager, US AWM",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Field/Medical-Education-Manager--US-AWM_R92836",
+    "location": "US - Field",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917544+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager, TendonSeam (Alabama)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Montgomery-AL/Account-Manager--TendonSeam--Miami--FL-_R92974",
+    "location": "2 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917546+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Staff Systems Verification Engineer",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Staff-Systems-Verification-Engineer_R92939",
+    "location": "Andover, MA",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917548+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "R&D Manager - Systems Verification",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/R-D-Manager---Systems-Verification_R92938-1",
+    "location": "Andover, MA",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917550+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager, TendonSeam (Kansas City, MO)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Kansas-City-MO/Account-Manager--TendonSeam--Kansas-City--MO-_R93195",
+    "location": "US - Kansas City, MO",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917553+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Senior Design Quality Engineer",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Memphis-TN/Senior-Design-Quality-Engineer_R93125",
+    "location": "Memphis, TN",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917555+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Market Access Policy Operations Manager",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Field/Market-Access-Policy-Operations-Manager_R92780",
+    "location": "US - Field",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917557+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Sales Representative: Trauma",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/ZAF---Cape-Town/Sales-Representative--Trauma_R92776-1",
+    "location": "ZAF - Cape Town",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917559+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "オーソぺディックス事業部_リコン営業職（千葉県・茨城県）",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/JPN---Tokyo/----_R92852-3",
+    "location": "JPN - Tokyo",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-25T08:29:04.917561+00:00",
     "source": "workday"
   },
   {
@@ -391,8 +1159,8 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 17 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652049+00:00",
+    "posting_date": "Posted 18 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226662+00:00",
     "source": "workday"
   },
   {
@@ -403,8 +1171,8 @@
     "location": "Eindhoven, Netherlands",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 15 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652047+00:00",
+    "posting_date": "Posted 16 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226659+00:00",
     "source": "workday"
   },
   {
@@ -415,8 +1183,8 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 13 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652041+00:00",
+    "posting_date": "Posted 14 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226653+00:00",
     "source": "workday"
   },
   {
@@ -427,8 +1195,8 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 13 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652043+00:00",
+    "posting_date": "Posted 14 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226655+00:00",
     "source": "workday"
   },
   {
@@ -439,9 +1207,213 @@
     "location": "California - Barnes",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 13 Days Ago",
-    "scraped_date": "2026-12-24T08:11:11.652045+00:00",
+    "posting_date": "Posted 14 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226657+00:00",
     "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "NPD Materials Specialist",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Oklahoma-City-OK/NPD-Materials-Specialist_R92639",
+    "location": "Oklahoma City, OK",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 11 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028552+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Inventory Analyst",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Tampa/Inventory-Analyst_R92606",
+    "location": "4 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 11 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028557+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Account Manager - BioTissue (Dallas, TX)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Dallas/Account-Manager---BioTissue--Dallas--TX-_R90667",
+    "location": "US - Dallas",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 11 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028559+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Mobile Field Logistics Specialist",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Nashville/Mobile-Field-Logistics-Specialist_R93688",
+    "location": "US - Nashville",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 11 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028561+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Tandem Diabetes Care",
+    "company_id": "tandemdiabetes",
+    "job_title": "Embedded Software Engineer I",
+    "job_link": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1",
+    "location": "California - High Bluff",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:20.226650+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Sports Medicine Associate Sales Representative (Arlington, TX)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Fort-Worth-TX/Sports-Medicine-Associate-Sales-Representative--Arlington--TX-_R93582",
+    "location": "US - Fort Worth, TX",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028530+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Sports Medicine Associate Sales Representative (Huntsville, AL)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Huntsville-AL/Associate-Sales-Representative--Huntsville--AL-_R93578",
+    "location": "US - Huntsville, AL",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028532+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Biologics Account Manager (St. Louis, MO)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---St-Louis-MO/Biologics-Account-Manager--St-Louis--MO-_R93620-1",
+    "location": "US - St. Louis, MO",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028534+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Biologics Account Manager (Lancaster, PA)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Lancaster-PA/Biologics-Account-Manager--Lancaster--PA-_R93607",
+    "location": "US - Lancaster, PA",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028536+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Sports Medicine Associate Sales Representative (Stamford, CT)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Bridgeport-CT/Sports-Medicine-Associate-Sales-Representative--Stamford--CT-_R93221",
+    "location": "US - Bridgeport, CT",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028538+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Customer Care Advisor",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/ESP---Esplugues-Campus/Customer-Care-Advisor_R92230",
+    "location": "ESP - Esplugues Campus",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028541+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "HSE Regional Sr. Manager, ASEAN/India",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/SGP---Singapore/HSE-Regional-Sr-Manager--ASEAN-India_R93335",
+    "location": "3 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028543+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Territory Manager (w/m/x) Orthopädie / Endoprothetik (Wien)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/AUT---Wien/Sales-Representative--w-m-x--Orthopdie--Wien-_R92345",
+    "location": "2 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028545+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Intern",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/MYS---Penang/Intern_R93693",
+    "location": "MYS - Penang",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028548+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Global Category Manager (APAC Regional Lead)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/MYS---Penang/Global-Category-Manager--APAC-Regional-Lead-_R93449",
+    "location": "MYS - Penang",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028550+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Smith+Nephew",
+    "company_id": "smithnephew",
+    "job_title": "Supervisor, Order Management with Spanish/German or Italian (Maternity Cover)",
+    "job_link": "https://smithnephew.wd5.myworkdayjobs.com/External/job/POL---Wroclaw/Supervisor--Global-Customer-Care--International-Case-Management-with-Spanish-German-or-Italian--Maternity-Cover-_R93053",
+    "location": "POL - Wroclaw",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 10 Days Ago",
+    "scraped_date": "2026-12-25T08:29:08.028554+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Butterfly Network",
+    "company_id": "butterflynetwork",
+    "job_title": "Staff Software Engineer, iOS",
+    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=8005281003",
+    "location": "New York, NY Office",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "2026-12-24",
+    "scraped_date": "2026-12-25T08:29:23.861853+00:00",
+    "source": "greenhouse"
   },
   {
     "company_name": "AcuityMD",
@@ -452,7 +1424,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-22",
-    "scraped_date": "2026-12-24T08:11:17.953191+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326087+00:00",
     "source": "greenhouse"
   },
   {
@@ -464,7 +1436,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-18",
-    "scraped_date": "2026-12-24T08:11:17.953173+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326070+00:00",
     "source": "greenhouse"
   },
   {
@@ -476,7 +1448,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409331+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861782+00:00",
     "source": "greenhouse"
   },
   {
@@ -488,7 +1460,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409349+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861799+00:00",
     "source": "greenhouse"
   },
   {
@@ -500,7 +1472,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409352+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861804+00:00",
     "source": "greenhouse"
   },
   {
@@ -512,7 +1484,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409358+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861816+00:00",
     "source": "greenhouse"
   },
   {
@@ -524,7 +1496,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409360+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861819+00:00",
     "source": "greenhouse"
   },
   {
@@ -536,7 +1508,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409367+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861827+00:00",
     "source": "greenhouse"
   },
   {
@@ -548,7 +1520,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409376+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861838+00:00",
     "source": "greenhouse"
   },
   {
@@ -560,7 +1532,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409377+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861842+00:00",
     "source": "greenhouse"
   },
   {
@@ -572,7 +1544,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409380+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861845+00:00",
     "source": "greenhouse"
   },
   {
@@ -584,7 +1556,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409382+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861848+00:00",
     "source": "greenhouse"
   },
   {
@@ -596,19 +1568,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409384+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "Butterfly Network",
-    "company_id": "butterflynetwork",
-    "job_title": "Staff Software Engineer, iOS",
-    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=8005281003",
-    "location": "New York, NY Office",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:15.409387+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861850+00:00",
     "source": "greenhouse"
   },
   {
@@ -620,7 +1580,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:17.953199+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326097+00:00",
     "source": "greenhouse"
   },
   {
@@ -632,7 +1592,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-24T08:11:17.953209+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326142+00:00",
     "source": "greenhouse"
   },
   {
@@ -644,7 +1604,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-15",
-    "scraped_date": "2026-12-24T08:11:17.953203+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326103+00:00",
     "source": "greenhouse"
   },
   {
@@ -656,7 +1616,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-14",
-    "scraped_date": "2026-12-24T08:11:19.213837+00:00",
+    "scraped_date": "2026-12-25T08:29:27.562584+00:00",
     "source": "greenhouse"
   },
   {
@@ -668,7 +1628,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-11",
-    "scraped_date": "2026-12-24T08:11:17.953194+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326091+00:00",
     "source": "greenhouse"
   },
   {
@@ -680,7 +1640,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-10",
-    "scraped_date": "2026-12-24T08:11:17.953201+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326100+00:00",
     "source": "greenhouse"
   },
   {
@@ -692,7 +1652,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-24T08:11:17.953196+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326094+00:00",
     "source": "greenhouse"
   },
   {
@@ -704,7 +1664,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-24T08:11:17.953211+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326145+00:00",
     "source": "greenhouse"
   },
   {
@@ -716,7 +1676,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-24T08:11:17.953215+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326154+00:00",
     "source": "greenhouse"
   },
   {
@@ -728,7 +1688,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-04",
-    "scraped_date": "2026-12-24T08:11:15.409354+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861807+00:00",
     "source": "greenhouse"
   },
   {
@@ -740,7 +1700,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-04",
-    "scraped_date": "2026-12-24T08:11:17.953213+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326152+00:00",
     "source": "greenhouse"
   },
   {
@@ -752,7 +1712,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-24T08:11:15.409356+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861813+00:00",
     "source": "greenhouse"
   },
   {
@@ -764,7 +1724,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-24T08:11:15.409370+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861831+00:00",
     "source": "greenhouse"
   },
   {
@@ -776,7 +1736,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-24T08:11:15.409372+00:00",
+    "scraped_date": "2026-12-25T08:29:23.861835+00:00",
     "source": "greenhouse"
   },
   {
@@ -788,7 +1748,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-24T08:11:17.953205+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326136+00:00",
     "source": "greenhouse"
   },
   {
@@ -800,7 +1760,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-11-23",
-    "scraped_date": "2026-12-24T08:11:17.953207+00:00",
+    "scraped_date": "2026-12-25T08:29:26.326139+00:00",
     "source": "greenhouse"
   }
 ]
