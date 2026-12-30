@@ -1,242 +1,50 @@
 [
   {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Invoice-to-Cash (I2C) Supervisor",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Bogot-Distrito-Capital-Colombia/Invoice-to-Cash--I2C--Supervisor_R-117292-1",
-    "location": "Bogotá, Distrito Capital, Colombia",
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Analyst, Finance (Internal Audit)",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Costa-Rica-Cartago-BSC/Senior-Analyst--Finance--Internal-Auditor-_Req-51202-1",
+    "location": "Costa Rica-Cartago-BSC",
     "department": "Not specified",
-    "jobType": "Full time",
+    "jobType": "Not specified",
     "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783585+00:00",
+    "scraped_date": "2026-12-30T08:55:29.631274+00:00",
     "source": "workday"
   },
   {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Immunology Sales Specialist, Gastroenterology (Sarasota, FL) – Johnson & Johnson Innovative Medicine",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Sarasota-Florida-United-States/Immunology-Sales-Specialist--Gastroenterology--Sarasota--FL----Johnson---Johnson-Innovative-Medicine_R-117239-1",
-    "location": "Sarasota, Florida, United States",
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Medical Imaging & Data Processing Student",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Israel-Caesarea-Granit/Medical-Imaging---Data-Processing-Student_Req-53359",
+    "location": "Israel-Caesarea Granit",
     "department": "Not specified",
-    "jobType": "Full time",
+    "jobType": "Not specified",
     "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783589+00:00",
+    "scraped_date": "2026-12-30T08:55:29.631277+00:00",
     "source": "workday"
   },
   {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Senior Site Manager / Oncology (2 openings)",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Senior-Site-Manager--2-openings-_R-114368",
-    "location": "7 Locations",
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Technician, Frontend Process Engineering",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Singapore/Technician--Frontend-Process-Engineering_Req-53327",
+    "location": "Singapore",
     "department": "Not specified",
-    "jobType": "Full time",
+    "jobType": "Not specified",
     "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783591+00:00",
+    "scraped_date": "2026-12-30T08:55:29.631284+00:00",
     "source": "workday"
   },
   {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Site Manager / Oncology (2 Openings)",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Site-Manager---Oncology_R-114373-1",
-    "location": "7 Locations",
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "R&D Clinical Imaging Engineer (Temporary)",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Israel-Caesarea-Granit/R-D-Clinical-Imaging-Engineer--Temporary-_Req-53360",
+    "location": "Israel-Caesarea Granit",
     "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783593+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Site Manager / Oncology",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Site-Manager---Oncology_R-114376-2",
-    "location": "17 Locations",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783595+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Senior Site Manager / Oncology",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Senior-Site-Manager---Oncology_R-114374-1",
-    "location": "16 Locations",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783597+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Executive Oncology Sales Specialist, Hematology (Akron, OH) – Johnson & Johnson Innovative Medicine",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Akron-Ohio-United-States/Executive-Oncology-Sales-Specialist--Hematology--Akron--OH----Johnson---Johnson-Innovative-Medicine_R-117267-1",
-    "location": "2 Locations",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783599+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Associate Director, Integrated Analytics, IMM-Autoantibody",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Horsham-Pennsylvania-United-States-of-America/Associate-Director--Integrated-Analytics--IMM-Autoantibody_R-117039-1",
-    "location": "Horsham, Pennsylvania, United States of America",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783601+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Inventory Warehouse Operator",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Jacksonville-Florida-United-States-of-America/Inventory-Warehouse-Operator_R-115566",
-    "location": "Jacksonville, Florida, United States of America",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783603+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "I2C DPS Director",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Bogot-Distrito-Capital-Colombia/I2C-DPS-Director_R-097995-1",
-    "location": "Bogotá, Distrito Capital, Colombia",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Yesterday",
-    "scraped_date": "2026-12-29T09:00:24.783605+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Senior Manager, HCC Southeast Asia",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Bangkok-Bangkok-Thailand/Sr-Manager--HCC-Southeast-Asia_R-078404-1",
-    "location": "Bangkok, Bangkok, Thailand",
-    "department": "Not specified",
-    "jobType": "Full time",
+    "jobType": "Not specified",
     "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783535+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Sr. Process Specialist Contamination Control",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Schaffhausen-Switzerland/Sr-Process-Specialist-Contamination-Control_R-117547-1",
-    "location": "Schaffhausen, Switzerland",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783555+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "SS 贵阳 PSR",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Kunming-Yunnan-China/SS--PSR_R-117800",
-    "location": "Kunming, Yunnan, China",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783558+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Onkoloji Ürün Uzmanı - Istanbul",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Istanbul-Turkey/Onkoloji-rn-Uzman---Istanbul_R-117742",
-    "location": "Istanbul, Turkey",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783561+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "POLO Associate",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Taguig-National-Capital-Region-Manila-Philippines/POLO-Associate_R-117782",
-    "location": "Taguig, National Capital Region (Manila), Philippines",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783563+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Manager, Source-to-Contract, APAC",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Taguig-National-Capital-Region-Manila-Philippines/Manager--Source-to-Contract--APAC_R-099129",
-    "location": "Taguig, National Capital Region (Manila), Philippines",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783567+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "FP&A Finance Analyst IM Japan (Japanese Bilingual)",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Taguig-National-Capital-Region-Manila-Philippines/FP-A-Finance-Analyst-IM-Japan--Japanese-Bilingual-_R-117350",
-    "location": "Taguig, National Capital Region (Manila), Philippines",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783576+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Lead, Commercial Technology, China",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Shanghai-China/Lead--Commercial-Technology--China_R-116674-2",
-    "location": "Shanghai, China",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783579+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "Sales Executive - Orthopaedic, Johor Bahru",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Johor-Malaysia/Sales-Executive---Orthopaedic--Johor-Bahru_R-110168",
-    "location": "Johor, Malaysia",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783581+00:00",
-    "source": "workday"
-  },
-  {
-    "company_name": "Johnson & Johnson",
-    "company_id": "jj",
-    "job_title": "SS 拉萨 PSR",
-    "job_link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Chengdu-Sichuan-China/SS--PSR_R-117772",
-    "location": "Chengdu, Sichuan, China",
-    "department": "Not specified",
-    "jobType": "Full time",
-    "posting_date": "Posted Today",
-    "scraped_date": "2026-12-29T09:00:24.783583+00:00",
+    "scraped_date": "2026-12-30T08:55:29.631258+00:00",
     "source": "workday"
   },
   {
@@ -247,8 +55,8 @@
     "location": "Remote US",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 7 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116509+00:00",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989196+00:00",
     "source": "workday"
   },
   {
@@ -259,8 +67,128 @@
     "location": "2 Locations",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 7 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116511+00:00",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989199+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "TMTT Sales & Clinical Manager (Based in São Paulo)",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Brazil-Field/Clinical-Manager--TMTT_Req-46946",
+    "location": "Brazil-Field",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534995+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Director, Engineering",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---California--Irvine/Director--Engineering---Textiles-Process-Engineering_Req-47095",
+    "location": "USA - California – Irvine",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534997+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Manager, Clinical Data Management",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---California--Irvine/Senior-Manager--Clinical-Data-Management_Req-53007-1",
+    "location": "USA - California – Irvine",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534999+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Therapy Market Development Manager, San Francisco CA, TMTT",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---California--San-Francisco/Therapy-Market-Development-Manager--San-Francisco-CA--TMTT_Req-52883",
+    "location": "4 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.535001+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Facilities Technologist, Maintenance",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Spain---Moncada---Valencia/Manufacturing-Facilities-Technologist_Req-52634",
+    "location": "Spain - Moncada - Valencia",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.535003+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Coordinator, Training Systems",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Spain-Valencia-Plant/Coordinator--Training-Systems_Req-52696",
+    "location": "Spain-Valencia Plant",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.535006+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Manager, Regional Quality",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/United-Arab-Emirates-Dubai/Senior-Manager--Regional-Quality_Req-52844",
+    "location": "United Arab Emirates-Dubai",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.535008+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "MES Technician",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Spain---Moncada---Valencia/MES-Technician_Req-51401",
+    "location": "Spain - Moncada - Valencia",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.535010+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Manufacturing Engineer II - Evening Shift",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Ireland-Limerick/Manufacturing-Engineer-II---Evening-Shift_Req-51781",
+    "location": "Ireland-Limerick",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.535012+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Manager, Commercial Transformation Lead",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Japan-Tokyo/Senior-Manager--Commercial-Transformation-Lead_Req-53300",
+    "location": "Japan-Tokyo",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 8 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.535014+00:00",
     "source": "workday"
   },
   {
@@ -271,8 +199,8 @@
     "location": "Remote US",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 6 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116490+00:00",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989175+00:00",
     "source": "workday"
   },
   {
@@ -283,8 +211,248 @@
     "location": "Remote US",
     "department": "Not specified",
     "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989192+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Field Clinical Specialist, Portland - Transcatheter Heart Valve",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---Oregon--Portland/Field-Clinical-Specialist--Portland---Transcatheter-Heart-Valve_Req-53326",
+    "location": "USA - Oregon – Portland",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631355+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Field Clinical Specialist, Salt Lake City UT, TMTT",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---Utah--Salt-Lake-City/Field-Clinical-Specialist--Salt-Lake-City-UT--TMTT_Req-53033",
+    "location": "3 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534958+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Quality Systems & CAPA Engineer II",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---California--Irvine/Engineer-II--Manufacturing--Quality-Assurance_Req-50259",
+    "location": "USA - California – Irvine",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534973+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Second Shift Entry Level Machine Operator $21.45/hr",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---Utah--Salt-Lake-City/Second-Shift-Entry-Level-Machine-Operator--2145-hr_Req-51655",
+    "location": "USA - Utah – Salt Lake City",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534976+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "First Shift Entry Level Machine Operator $19.50/hr",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---Utah--Salt-Lake-City/First-Shift-Entry-Level-Machine-Operator--1950-hr_Req-51654",
+    "location": "USA - Utah – Salt Lake City",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534978+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Second Shift Entry Level Assembler $21.45/hr",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---Utah--Salt-Lake-City/Second-Shift-Entry-Level-Assembler--1950-_Req-51650",
+    "location": "USA - Utah – Salt Lake City",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534981+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "First Shift Entry Level Assembler $19.50/hr",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---Utah--Salt-Lake-City/First-Shift-Entry-Level-Assembler--1950_Req-51649",
+    "location": "USA - Utah – Salt Lake City",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534983+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "TMTT Field Clinical Specialist - Central & Southern Europe",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Poland-Field/TMTT-Field-Clinical-Specialist---Central---Southern-Europe_Req-52652",
+    "location": "2 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534985+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Scientist, AI / ML & Computer Vision",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---California--Irvine/Senior-Scientist--AI---ML---Computer-Vision_Req-51182",
+    "location": "USA - California – Irvine",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534988+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Field Clinical Specialist, South Central PA- Transcatheter Heart Valve",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---Pennsylvania--Harrisburg/Field-Clinical-Specialist--South-Central-PA--Transcatheter-Heart-Valve_Req-53279",
+    "location": "3 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534990+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Sales Rep, TMTT, Osaka",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Japan-Osaka/Sales-Rep--TMTT--Osaka_Req-51766-1",
+    "location": "Japan-Osaka",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 7 Days Ago",
+    "scraped_date": "2026-12-30T08:55:30.534992+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Analyst, Compensation",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Costa-Rica-Cartago-BSC/Analyst--Compensation_Req-53355-1",
+    "location": "Costa Rica-Cartago-BSC",
+    "department": "Not specified",
+    "jobType": "Not specified",
     "posting_date": "Posted 6 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116506+00:00",
+    "scraped_date": "2026-12-30T08:55:29.631308+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Area Sales Manager, St. Louis / Kansas City, IHFM",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---Missouri--St-Louis/Area-Sales-Manager---St-Louis---Kansas-City---IHFM_Req-51221",
+    "location": "3 Locations",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 6 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631311+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Territory Manager, Dallas/Fort Worth TX, TMTT",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---Texas---Dallas/Territory-Manager--Dallas-Fort-Worth-TX--TMTT_Req-52706-1",
+    "location": "USA - Texas - Dallas",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 6 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631313+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Analyst, Buyer",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Costa-Rica-Cartago-Wet-Plant/Analyst--Planner--Buyer_Req-50841",
+    "location": "Costa Rica-Cartago-Wet Plant",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 6 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631315+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Manager, Pricing Analysis and Strategy- Transcatheter Heart Valve",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/USA---California--Irvine/Manager--Pricing-Analysis-and-Strategy--Transcatheter-Heart-Valve_Req-53274",
+    "location": "USA - California – Irvine",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 6 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631317+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Key Account Manager",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/China-Fuzhou-Field/Key-Account-Manager_Req-53335",
+    "location": "China-Fuzhou-Field",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 6 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631319+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Analyst, Planner/Buyer",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Singapore/Analyst--Planner-Buyer_Req-51107",
+    "location": "Singapore",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 6 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631345+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Engineer, Facilities",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Singapore/Senior-Engineer--Facilities_Req-52001",
+    "location": "Singapore",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 6 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631351+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Specialist, Imaging Specialist, TMTT",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Japan-Tokyo/Senior-Specialist--Imaging-Specialist--TMTT_Req-53357-5",
+    "location": "Japan-Tokyo",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 5 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631306+00:00",
     "source": "workday"
   },
   {
@@ -296,7 +464,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952478+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718667+00:00",
     "source": "workday"
   },
   {
@@ -308,7 +476,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952497+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718681+00:00",
     "source": "workday"
   },
   {
@@ -320,7 +488,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952499+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718684+00:00",
     "source": "workday"
   },
   {
@@ -332,7 +500,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952502+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718687+00:00",
     "source": "workday"
   },
   {
@@ -344,7 +512,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952504+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718689+00:00",
     "source": "workday"
   },
   {
@@ -356,7 +524,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952506+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718691+00:00",
     "source": "workday"
   },
   {
@@ -368,7 +536,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952509+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718693+00:00",
     "source": "workday"
   },
   {
@@ -380,7 +548,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952511+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718695+00:00",
     "source": "workday"
   },
   {
@@ -392,7 +560,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952513+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718697+00:00",
     "source": "workday"
   },
   {
@@ -404,7 +572,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952515+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718699+00:00",
     "source": "workday"
   },
   {
@@ -416,7 +584,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952517+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718701+00:00",
     "source": "workday"
   },
   {
@@ -428,7 +596,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952518+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718703+00:00",
     "source": "workday"
   },
   {
@@ -440,7 +608,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952520+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718705+00:00",
     "source": "workday"
   },
   {
@@ -452,7 +620,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952522+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718708+00:00",
     "source": "workday"
   },
   {
@@ -464,7 +632,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "Posted 30+ Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.952524+00:00",
+    "scraped_date": "2026-12-30T08:55:52.718710+00:00",
     "source": "workday"
   },
   {
@@ -475,8 +643,8 @@
     "location": "Remote US",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 28 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116545+00:00",
+    "posting_date": "Posted 29 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989243+00:00",
     "source": "workday"
   },
   {
@@ -487,8 +655,8 @@
     "location": "Remote US",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 26 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116543+00:00",
+    "posting_date": "Posted 27 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989240+00:00",
     "source": "workday"
   },
   {
@@ -499,8 +667,8 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 25 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116541+00:00",
+    "posting_date": "Posted 26 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989238+00:00",
     "source": "workday"
   },
   {
@@ -511,8 +679,80 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 22 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116540+00:00",
+    "posting_date": "Posted 23 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989235+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Operario/a de Fabricación de Válvulas Cardíacas",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Spain---Moncada---Valencia/Operario-a-de-Fabricacin-de-Vlvulas-Cardacas_Req-53362",
+    "location": "Spain - Moncada - Valencia",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631288+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Algorithms Engineer - Medical Imaging AI",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Israel-Caesarea-Granit/Principal-Algorithms-Engineer---Medical-Imaging-AI_Req-52502",
+    "location": "Israel-Caesarea Granit",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631293+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Senior Sales Manager, TAVI",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Israel-Caesarea-Field/Senior-Sales-Manager--TAVI_Req-52955",
+    "location": "Israel-Caesarea-Field",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631295+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Working Student, Portfolio Marketing, TMTT",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Germany-Garching/Working-Student--Portfolio-Marketing--TMTT_Req-53055",
+    "location": "Germany-Garching",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631298+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Director, Medical Affairs",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Japan-Tokyo/Evidence-based-Education---KOL-Engagement---Manager--Medical-Affairs_Req-52695",
+    "location": "Japan-Tokyo",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631302+00:00",
+    "source": "workday"
+  },
+  {
+    "company_name": "Edwards Lifesciences",
+    "company_id": "edwards",
+    "job_title": "Manager, Quality",
+    "job_link": "https://edwards.wd5.myworkdayjobs.com/edwardscareers/job/Korea-Seoul/Manager--Quality_Req-53010",
+    "location": "Korea-Seoul",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "Posted 2 Days Ago",
+    "scraped_date": "2026-12-30T08:55:29.631304+00:00",
     "source": "workday"
   },
   {
@@ -523,8 +763,8 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 18 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116533+00:00",
+    "posting_date": "Posted 19 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989226+00:00",
     "source": "workday"
   },
   {
@@ -535,8 +775,8 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 18 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116536+00:00",
+    "posting_date": "Posted 19 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989228+00:00",
     "source": "workday"
   },
   {
@@ -547,8 +787,8 @@
     "location": "California - Barnes",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 18 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116538+00:00",
+    "posting_date": "Posted 19 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989232+00:00",
     "source": "workday"
   },
   {
@@ -559,8 +799,8 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 14 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116531+00:00",
+    "posting_date": "Posted 15 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989224+00:00",
     "source": "workday"
   },
   {
@@ -571,8 +811,8 @@
     "location": "Pennsylvania Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 13 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116524+00:00",
+    "posting_date": "Posted 14 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989216+00:00",
     "source": "workday"
   },
   {
@@ -583,8 +823,8 @@
     "location": "California - High Bluff",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 13 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116526+00:00",
+    "posting_date": "Posted 14 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989218+00:00",
     "source": "workday"
   },
   {
@@ -595,8 +835,8 @@
     "location": "California - Barnes",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 13 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116529+00:00",
+    "posting_date": "Posted 14 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989221+00:00",
     "source": "workday"
   },
   {
@@ -607,8 +847,8 @@
     "location": "Pennsylvania Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 12 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116522+00:00",
+    "posting_date": "Posted 13 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989213+00:00",
     "source": "workday"
   },
   {
@@ -619,8 +859,8 @@
     "location": "California Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 11 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116513+00:00",
+    "posting_date": "Posted 12 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989202+00:00",
     "source": "workday"
   },
   {
@@ -631,8 +871,8 @@
     "location": "South Carolina Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 11 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116515+00:00",
+    "posting_date": "Posted 12 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989205+00:00",
     "source": "workday"
   },
   {
@@ -643,8 +883,8 @@
     "location": "Remote US",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 11 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116518+00:00",
+    "posting_date": "Posted 12 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989208+00:00",
     "source": "workday"
   },
   {
@@ -655,9 +895,21 @@
     "location": "United Kingdom Remote",
     "department": "Not specified",
     "jobType": "Not specified",
-    "posting_date": "Posted 11 Days Ago",
-    "scraped_date": "2026-12-29T09:00:50.116520+00:00",
+    "posting_date": "Posted 12 Days Ago",
+    "scraped_date": "2026-12-30T08:55:51.989210+00:00",
     "source": "workday"
+  },
+  {
+    "company_name": "Butterfly Network",
+    "company_id": "butterflynetwork",
+    "job_title": "Sr. Manager, Hardware and Operations Engineering",
+    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=7991173003",
+    "location": "Taoyuan City, Taiwan Office",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "2026-12-29",
+    "scraped_date": "2026-12-30T08:55:55.549175+00:00",
+    "source": "greenhouse"
   },
   {
     "company_name": "Butterfly Network",
@@ -668,19 +920,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-28",
-    "scraped_date": "2026-12-29T09:00:53.807236+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "Butterfly Network",
-    "company_id": "butterflynetwork",
-    "job_title": "Staff Software Engineer, iOS",
-    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=8005281003",
-    "location": "New York, NY Office",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-24",
-    "scraped_date": "2026-12-29T09:00:53.807273+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549153+00:00",
     "source": "greenhouse"
   },
   {
@@ -692,7 +932,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-22",
-    "scraped_date": "2026-12-29T09:00:56.276172+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028788+00:00",
     "source": "greenhouse"
   },
   {
@@ -704,7 +944,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-18",
-    "scraped_date": "2026-12-29T09:00:56.276148+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028774+00:00",
     "source": "greenhouse"
   },
   {
@@ -716,7 +956,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807214+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549134+00:00",
     "source": "greenhouse"
   },
   {
@@ -728,7 +968,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807233+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549149+00:00",
     "source": "greenhouse"
   },
   {
@@ -740,7 +980,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807239+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549155+00:00",
     "source": "greenhouse"
   },
   {
@@ -752,7 +992,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807246+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549160+00:00",
     "source": "greenhouse"
   },
   {
@@ -764,7 +1004,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807252+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549163+00:00",
     "source": "greenhouse"
   },
   {
@@ -776,43 +1016,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807255+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "Butterfly Network",
-    "company_id": "butterflynetwork",
-    "job_title": "Senior Director, Software Engineering",
-    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=7998618003",
-    "location": "New York, NY Office",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807263+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "Butterfly Network",
-    "company_id": "butterflynetwork",
-    "job_title": "Sr. Manager, Hardware and Operations Engineering",
-    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=7991173003",
-    "location": "Taoyuan City, Taiwan Office",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807265+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "Butterfly Network",
-    "company_id": "butterflynetwork",
-    "job_title": "Staff Engineer, Full Stack",
-    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=8235756003",
-    "location": "California - Hybrid; Florida - Remote; Illinois - Remote; Massachusetts - Remote; New York, NY Office; Texas - Remote; Washington - Remote",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807267+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549169+00:00",
     "source": "greenhouse"
   },
   {
@@ -824,7 +1028,19 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807269+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549178+00:00",
+    "source": "greenhouse"
+  },
+  {
+    "company_name": "Butterfly Network",
+    "company_id": "butterflynetwork",
+    "job_title": "Staff Engineer, Full Stack",
+    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=8235756003",
+    "location": "California - Hybrid; Florida - Remote; Illinois - Remote; Massachusetts - Remote; New York, NY Office; Texas - Remote; Washington - Remote",
+    "department": "Not specified",
+    "jobType": "Not specified",
+    "posting_date": "2026-12-17",
+    "scraped_date": "2026-12-30T08:55:55.549180+00:00",
     "source": "greenhouse"
   },
   {
@@ -836,7 +1052,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:53.807271+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549182+00:00",
     "source": "greenhouse"
   },
   {
@@ -848,7 +1064,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:56.276180+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028795+00:00",
     "source": "greenhouse"
   },
   {
@@ -860,7 +1076,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-17",
-    "scraped_date": "2026-12-29T09:00:56.276204+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028806+00:00",
     "source": "greenhouse"
   },
   {
@@ -872,7 +1088,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-15",
-    "scraped_date": "2026-12-29T09:00:56.276184+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028800+00:00",
     "source": "greenhouse"
   },
   {
@@ -884,7 +1100,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-11",
-    "scraped_date": "2026-12-29T09:00:56.276175+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028791+00:00",
     "source": "greenhouse"
   },
   {
@@ -896,7 +1112,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-10",
-    "scraped_date": "2026-12-29T09:00:56.276182+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028798+00:00",
     "source": "greenhouse"
   },
   {
@@ -908,19 +1124,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-29T09:00:56.276177+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "AcuityMD",
-    "company_id": "acuitymd",
-    "job_title": "Senior Revenue Accountant",
-    "job_link": "https://job-boards.greenhouse.io/acuitymd/jobs/6232431004",
-    "location": "Boston or Remote",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-29T09:00:56.276206+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028793+00:00",
     "source": "greenhouse"
   },
   {
@@ -932,7 +1136,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-07",
-    "scraped_date": "2026-12-29T09:00:56.276211+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028810+00:00",
     "source": "greenhouse"
   },
   {
@@ -944,7 +1148,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-04",
-    "scraped_date": "2026-12-29T09:00:53.807241+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549158+00:00",
     "source": "greenhouse"
   },
   {
@@ -956,31 +1160,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-04",
-    "scraped_date": "2026-12-29T09:00:56.276209+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "Butterfly Network",
-    "company_id": "butterflynetwork",
-    "job_title": "Principal Full Stack Software Engineer",
-    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=7982022003",
-    "location": "New York, NY Office",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-29T09:00:53.807244+00:00",
-    "source": "greenhouse"
-  },
-  {
-    "company_name": "Butterfly Network",
-    "company_id": "butterflynetwork",
-    "job_title": "Remote Principal Full Stack Software Engineer",
-    "job_link": "https://www.butterflynetwork.com/careers?gh_jid=7982117003",
-    "location": "Arizona - Remote; California - Remote; Colorado - Remote; Connecticut - Remote; Florida - Remote; Georgia - Remote; Illinois - Remote; Kansas - Remote; Massachusetts - Remote; Michigan - Remote; Minnesota - Remote; Missouri - Remote; New Jersey - Remote; New York - Remote; North Carolina - Remote; Ohio - Remote; Pennsylvania - Remote; Tennessee - Remote; Texas - Remote; Utah - Remote; Washington - Remote; Wyoming - Remote",
-    "department": "Not specified",
-    "jobType": "Not specified",
-    "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-29T09:00:53.807258+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028808+00:00",
     "source": "greenhouse"
   },
   {
@@ -992,7 +1172,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-29T09:00:53.807261+00:00",
+    "scraped_date": "2026-12-30T08:55:55.549173+00:00",
     "source": "greenhouse"
   },
   {
@@ -1004,7 +1184,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-12-03",
-    "scraped_date": "2026-12-29T09:00:56.276200+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028802+00:00",
     "source": "greenhouse"
   },
   {
@@ -1016,7 +1196,7 @@
     "department": "Not specified",
     "jobType": "Not specified",
     "posting_date": "2026-11-23",
-    "scraped_date": "2026-12-29T09:00:56.276202+00:00",
+    "scraped_date": "2026-12-30T08:55:58.028804+00:00",
     "source": "greenhouse"
   }
 ]
